@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../drug_analysis_dataset.csv"
+		},
+		{
+			"path": "../travel"
+		}
+	],
+	"settings": {}
+}
